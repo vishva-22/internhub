@@ -1,0 +1,22 @@
+# Python / Django
+venv/
+.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Other
+*.log
+.DS_Store
+Thumbs.db

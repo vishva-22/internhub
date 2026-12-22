@@ -1,0 +1,6 @@
+{
+  "name": "InternHub",
+  "description": "Find your first internship or fresher job with an interactive Career Readiness Meter and Smart Opportunity Match.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

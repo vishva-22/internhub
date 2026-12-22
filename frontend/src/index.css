@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-brand: #6941C6;
+  --color-brand-hover: #5331A3;
+  --color-lavender: #F4F0FF;
+  --color-surface: #FFFFFF;
+  --color-canvas: #F9F8FC;
+  --color-ink: #25233A;
+  --color-muted: #77758A;
+  --color-border-light: #E9E5F2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F9F8FC;
+    color: #25233A;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.card-surface {
+  background-color: #FFFFFF;
+  border: 1px solid #E9E5F2;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(37, 35, 58, 0.04);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #6941C6;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
